@@ -1,1 +1,1 @@
-Welcome to the Link wiki!
+Welcome to the Contiki-Device-Link wiki!
