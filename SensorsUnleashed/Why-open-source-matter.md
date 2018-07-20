@@ -4,12 +4,12 @@ its not even safe to buy from the big vendors, see
 example.
 In an open source project, anyone can continue the development.
 
-* Privacy. If the source is closed, how do you know what data is flowing in and
+* Trust. If the source is closed, how do you know which data is flowing in and
 out your local network. Information can worst case be used to determine if your
 at home or not. The wrong people might find this information useful. Some
-companies any personal information to generate a profile about who you are,
-where you are and why.
-* Security. Closed source projects, often ship their products, and forget about
+companies use any personal information to generate a profile about who you are,
+where you are and why. Only trust the source.
+* Security. Closed source projects often ship their products and forget about
 them afterwards. The risk is, that someone can take control of your devices,
 but the company refuses to patch the vulnerability. Just take a look at most
 mobile manufactures.
