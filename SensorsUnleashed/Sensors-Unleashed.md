@@ -35,20 +35,19 @@ Some times it would be nice to add more complexity to a pairing setup. It could 
 The next chapter will show how it could be used.
 
 ## Pairing
-*Pairing is the process of tying a device event to a device action*
+*Pairing is the process of linking a device event to a device action*
 
 Two devices that needs pairing does not have to be in separate nodes. It could be another device in the same node, it self or a device in another node in the network.
 
 Pairing devices together is done from the setup Tool.
 From the previous example we had a temperature sensor, a timer and a relay. These could be paired as:
 
-> 
-Pairing 1: Temperature below event (10C) -> Relay On action
-Pairing 2: Relay above event (On) -> Timer Start action
-Pairing 3: Timer above event (2h) -> Relay off action
-Pairing 4: Relay below event (off) -> Timer reset-off action
-Pairing 5: Temperature above event (16C) -> Relay off action
-> 
+Pairing 1: Temperature below event (10C) -> Relay On action  
+Pairing 2: Relay above event (On) -> Timer Start action  
+Pairing 3: Timer above event (2h) -> Relay off action  
+Pairing 4: Relay below event (off) -> Timer reset-off action  
+Pairing 5: Temperature above event (16C) -> Relay off action  
+
 
 This simple setup will enable us to turn on a heating element in our shed when temperature goes below 10C, of again when it is above 16C or when the heater has been running for more than 2 hours. The setup can be further expanded to whatever is needed, only limiting factor is your imagination and the devices available.
 
