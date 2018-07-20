@@ -1,24 +1,51 @@
-This entire wiki is not at all finished. I have prioritized writing what I had in my head, when it was there. I will read it all through when I get the time.
+The Sensors Unleashed project work with two concept types: Nodes and devices.
 
-I live in an old house with no possibilty to add any advanced bells or wistles. If I want to link one light with another, I'm forced to route physical wires from one light to another. Most often with the wires visible. What I needed was a way to use my old link two wireless devices, and thats why I came up with this project.
+A node is a physically hardware devices where as a device is part of a node. This mean that a node can contain any number of devices like a timer module, counter module, a relay module etc.
 
-A devices will publish its capabilities, and anyone can link up with it. E.g. a button will publish it self as a toggle button. It will send out 1 for on and 0 for off. Any other devices, can then be paired with the device and act on its on or off events.
+## Events
 
-Button ----> Relay (Light)
+*Events is emitted from a device when it senses a change that fits its criteria.*
 
-These simple features can be expanded to be extremely advanced. For istance, If I want to teach my 5 year old daugter about what money is and can do, I could let her pocket money be dependent of the amount of time she spend consuming power in front of her tv. I could link a system like
+A device can post 3 types of events:
+  * Above
+  * Below
+  * Change
 
-Button ----> Timer Button ----> Relay (TV Plug)
+When these events will be posted is depended of the kind of sensor. A temperature sensor could be made to post an Above event when temperature is rising above a setpoint and a Below event when temperature is falling below another setpoint. The Change event could be set to be posted when changes in temperature is more its setpoint.
 
-The Button will be linked to both a plug and a relay. When it is turned on, the timer will start counting, and off, the timer will stop again. Every month I will read the timer, and ajust her pocket money accordingly.
+Example setup:
+  Above event = 16C
+  Below event = 10C
+  Change event = 1C
 
-I could also do this:
+The temperature device will emit Above event when temperature is rising and crosses the 16C line. The Below event when temperature is falling and crosses the 10C line. The change event when temperature changes 1C.
 
-Button ----> Timer ----> Relay
+## Actions
 
-I could adjust the timer to only relay the button press event between 5pm to 7pm.
+*An action is something that makes the device perform a task*
 
-You get the point. Anything is just a plain link, and the only limitation is the amount of different devices available.
+Every device can have as many actions as the designer wants it to have. A relay device could have a Toggle, On and Off action. The Toggle action would change its state. The On action will close the relay and the Off action release it again.
 
-I want the system to follow open standards, it has to be open source, and it has to be community driven!
+## Virtual devices
 
+*A virtual device is a device that will live only in software*
+
+Some times it would be nice to add more complexity to a pairing setup. It could be Timers, Counters, Gates etc. A Timer will post its above event when it has counted to its Above setpoint. It has actions to stop, start and reset-stop, reset-start.
+
+## Pairing
+*Pairing is the process of tying a device event to a device action*
+
+Two devices that needs pairing does not have to be in separete nodes. It could be another device in the same node, it self or a device in another node in the network.
+
+Pairing devices together is done from the setup Tool.
+From the prevois example we had a temperature sensor, a timer and a relay.
+
+Pairing 1: Temperature below event (10C) -> Relay On action
+Pairing 2: Relay above event (On) -> Timer Start action
+Pairing 3: Timer above event (2h) -> Relay off action
+Pairing 4: Relay below event (off) -> Timer reset-off action
+Pairing 5: Temperature above event (16C) -> Relay off action
+
+This simple setup will enable us to turn on a heating element in our shed when temperature goes below 10C, of again when it is above 16C or when the heater has been running for more than 2h. The setup can be further expanded to whatever is needed, only limiting factor is your imagination and the devices available.
+
+The kind of devices inside a node and its capabilities are all published to the setup Tool when requested. From here the limits for when to emit events and testing the setup can be done.
