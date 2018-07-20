@@ -1,4 +1,5 @@
 * [Sensors Unleashed](Sensors-Unleashed)
+    * [About](About)
     * [Why open source matter](Why-open-source-matter)
     * Want to join?
     * Current status
