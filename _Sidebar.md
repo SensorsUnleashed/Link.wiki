@@ -10,8 +10,9 @@
     * Tap Device
 * Hardware Platform
     * Design considerations
-    * [Future devices](Future-devices)
+    * [Relay Board](Relay-board)
     * zb3219PA XBEE Adapter
+    * [Future devices](Future-devices)
 * [Debugging](./Debugging)
     * [XDS100v3](./XDS100v3)
 * IPv6 router setup
