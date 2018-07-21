@@ -1,4 +1,3 @@
-# Description
 The relay board consist of two devices. A mains detector and a relay output.
 
 Two kind of casings has been made in freecad ready for 3d printing. A box for placing it on a surface, and one that can be ceiling mounted.
