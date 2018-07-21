@@ -5,9 +5,9 @@ Two kind of casings has been made in freecad ready for 3d printing. A box for pl
 
 Below: Images of the relay board mounted on my ceiling. (It needs the hat of course).
 
-![test](/img/Hardware/Relayboard-ceiling1.jpg)
+![Image of relayboard mounted on the ceiling 1](./img/Hardware/Relayboard-ceiling1.jpg)
 
-![test](/img/Hardware/Relayboard-ceiling2.jpg)
+![Image of relayboard mounted on the ceiling 2](./img/Hardware/Relayboard-ceiling2.jpg)
 
 
 ## Mainsdetector
