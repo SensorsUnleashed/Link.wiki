@@ -1,5 +1,5 @@
 * General
-    * [About](About)
+    * [The creator](About)
     * Want to join?
     * Current status
     * [Features](Features)
