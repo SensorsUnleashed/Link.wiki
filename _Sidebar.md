@@ -1,13 +1,8 @@
-* [Sensors Unleashed](Sensors-Unleashed)
+* General
     * [About](About)
-    * [Why open source matter](Why-open-source-matter)
     * Want to join?
     * Current status
     * [Features](Features)
-* Contiki
-    * [APPS: Uart Sensor](Uart-Sensor)
-    * Run on Native
-    * Tap Device
 * Hardware Platform
     * Design considerations
     * [Relay Board](Relay-board)
