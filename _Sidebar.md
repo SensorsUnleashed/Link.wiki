@@ -1,4 +1,4 @@
-* General
+* [General](Home)
     * [The creator](About)
     * Want to join?
     * Current status
