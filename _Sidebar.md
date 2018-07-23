@@ -3,6 +3,7 @@
     * Want to join?
     * Current status
     * [Features](Features)
+    * [Roadmap](Roadmap)
 * Hardware Platform
     * Design considerations
     * [Relay Board](Relay-board)
