@@ -17,6 +17,8 @@ A device can post 3 types of events:
   * Below
   * Change
 
+An event can be disabled, in which case the event doesn't get posted.
+
 Its the designer of the device that decides what trigger any of these events. A temperature sensor e.g. could be made to post an Above event when temperature is rising above a setpoint and a Below event when temperature is falling below another setpoint. The Change event could be set to be posted when changes in temperature is more than its setpoint.
 
 Example setup:
