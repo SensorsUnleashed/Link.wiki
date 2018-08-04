@@ -4,6 +4,9 @@
     * Current status
     * [Features](Features)
     * [Roadmap](Roadmap)
+* Communication
+    * [6LowPan](6LowPan)
+    * CoAP
 * Hardware Platform
     * Design considerations
     * [Relay Board](Relay-board)
