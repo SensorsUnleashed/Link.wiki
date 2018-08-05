@@ -10,7 +10,7 @@ Contiki-ng together with the 802.15.4 radio gives us the very best in terms of p
 
 Contiki-ng can be setup in a viarity of ways. In the following chapters I will try to explain how Sensors Unleashed is setup to use it.
 
-# 6LowPan
+# Network
 ![6LowPan Principle](./img/Network/6LowPan_mesh.jpg)
 
 Sensors Unleashed uses IPv6 over Low-Power Wireless Personal Area Networks or [6LowPan](https://en.wikipedia.org/wiki/6LoWPAN) as its basic communication form.
@@ -23,7 +23,9 @@ Each node has a link local IP6 address which is formed by using the device mac a
 
 The Link Local address will also be used by the RPL-lite during power up. Each node will together with the remaining nodes in the network determine the best route to the Root node (In this case the border router) and each node will at the end have exactly one parent. When the network is build each node will have a global IP6 address.
 
-If a node want to communicate with another node using RPL-lite, it will send the message to its parent, which again will pass it on to its parent. This will continue until the right receiver has been reached, or when it hits the root node. The root node is the only node that knows everything about the network, and it will now add the routing information to message and pass it on to the right node in tree. This node will read the route and pass it on through the network till the right receiver has been reached.
+If a node want to communicate with another node using RPL-lite, it will send the message to its parent, which again will pass it on to its parent. This will continue until the right receiver has been reached, or when it hits the root node. The root node is the only node that knows everything about the network, and it will now add the routing information to the message and pass it on to the right node in tree. This node will read the route and pass it on through the network till the right receiver has been reached.
+
+If a node sends a message to a node or computer outside the network, eventually the message will reach the root. In this case the root knows its not one of the nodes and passes it out on the regular internet through the border router.
 
 ## Border router
-A cool thing about using IP6 and RPL is that now that each and every node has a global IP6 address, and any computer can communicate directly with the nodes through the border router using standard tools already part of a modern operating system like Windows, Linux or MacOS. Because IP6 addresses are global, the computer can be all around the world. This also means that you can pair a button in your summerhouse to a lightbulb in your living room without having to go through a 3.party cloud.
+A cool thing about using IP6 and RPL is that now that each and every node has a global IP6 address, any computer can communicate directly with the nodes through the border router using standard tools already part of a modern operating system like Windows, Linux or MacOS. Because IP6 addresses are global, the computer can be all around the world. This also means that you can pair a button in your summerhouse with a light bulb in your living room without having to go through a 3.party cloud.
