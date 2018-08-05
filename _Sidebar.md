@@ -4,8 +4,8 @@
     * Current status
     * [Features](Features)
     * [Roadmap](Roadmap)
-* Communication
-    * [6LowPan](6LowPan)
+* Network
+    * [Base System](System)
     * CoAP
 * Hardware Platform
     * Design considerations
